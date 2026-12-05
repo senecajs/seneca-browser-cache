@@ -54,6 +54,18 @@ Organised by the [Diátaxis](https://diataxis.fr) framework:
 
 Working on this repo with an AI agent? See [AGENTS.md](AGENTS.md).
 
+## Tests
+
+The tests run on the Node.js test runner (`node:test`) with
+`node:assert/strict`, on Node.js 24 or later (`.nvmrc` selects 24). They
+load the bundle of the `@seneca/browser` development dependency, or a
+sibling checkout of `seneca-browser` when `SENECA_BROWSER_SIBLING=1` is
+set:
+
+```sh
+npm test
+```
+
 ## License
 
 MIT

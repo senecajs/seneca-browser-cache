@@ -7,7 +7,7 @@
  * @seneca/gateway-express sends one). */
 
 const { test, before, after } = require('node:test')
-const assert = require('node:assert')
+const assert = require('node:assert/strict')
 const Http = require('node:http')
 
 const { Seneca } = require('./load-seneca.js')
