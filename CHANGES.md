@@ -29,3 +29,7 @@ published before. The repository came from voxgig
   and check which bundle is loaded.
 * Not tested: no test runs in a real browser. The tests run the bundle in
   Node.js, with the global `fetch` of Node.js.
+* The tests use `node:assert/strict` instead of the loose `node:assert`.
+  No expected value changed. The 19 tests are the same. `npm test` no
+  longer passes `--test-force-exit`: the test processes exit by
+  themselves. The repository has an `.nvmrc` that selects Node.js 24.

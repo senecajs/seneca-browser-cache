@@ -5,7 +5,7 @@
  * process), so no other test has used up a notice before it. */
 
 const { test } = require('node:test')
-const assert = require('node:assert')
+const assert = require('node:assert/strict')
 
 const { Seneca } = require('./load-seneca.js')
 
